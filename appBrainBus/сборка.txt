@@ -1,0 +1,1 @@
+"C:\Qt\6.11.1\mingw_64\bin\windeployqt.exe" --release --qmldir "F:\ProRUSefi\QT-Dash\BrainBus" "F:\ProRUSefi\QT-Dash\test\appBrainBus.exe"
