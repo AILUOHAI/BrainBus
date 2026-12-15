@@ -9,6 +9,8 @@ Module {
     Component {
         file: "private/qqmlmodelsmodule_p.h"
         lineNumber: 39
+        resolvedFile: "qabstractitemmodel.h"
+        lineNumberInResolvedFile: 259
         name: "QAbstractItemModel"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -564,6 +566,8 @@ Module {
     Component {
         file: "private/qqmlmodelsmodule_p.h"
         lineNumber: 48
+        resolvedFile: "qabstractitemmodel.h"
+        lineNumberInResolvedFile: 477
         name: "QAbstractListModel"
         accessSemantics: "reference"
         prototype: "QAbstractItemModel"
@@ -671,6 +675,8 @@ Module {
     Component {
         file: "private/qqmlmodelsmodule_p.h"
         lineNumber: 31
+        resolvedFile: "qitemselectionmodel.h"
+        lineNumberInResolvedFile: 89
         name: "QItemSelectionModel"
         accessSemantics: "reference"
         prototype: "QObject"

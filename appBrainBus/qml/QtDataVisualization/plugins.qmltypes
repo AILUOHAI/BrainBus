@@ -1551,6 +1551,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 87
+        resolvedFile: "q3dcamera.h"
+        lineNumberInResolvedFile: 13
         name: "Q3DCamera"
         accessSemantics: "reference"
         prototype: "Q3DObject"
@@ -1727,6 +1729,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 101
+        resolvedFile: "q3dinputhandler.h"
+        lineNumberInResolvedFile: 13
         name: "Q3DInputHandler"
         accessSemantics: "reference"
         prototype: "QAbstract3DInputHandler"
@@ -1795,6 +1799,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 88
+        resolvedFile: "q3dlight.h"
+        lineNumberInResolvedFile: 13
         name: "Q3DLight"
         accessSemantics: "reference"
         prototype: "Q3DObject"
@@ -1824,6 +1830,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 110
+        resolvedFile: "q3dobject.h"
+        lineNumberInResolvedFile: 18
         name: "Q3DObject"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -1860,6 +1868,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 79
+        resolvedFile: "q3dscene.h"
+        lineNumberInResolvedFile: 17
         name: "Q3DScene"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2011,6 +2021,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 105
+        resolvedFile: "q3dtheme.h"
+        lineNumberInResolvedFile: 17
         name: "Q3DTheme"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2358,6 +2370,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 111
+        resolvedFile: "qabstract3daxis.h"
+        lineNumberInResolvedFile: 16
         name: "QAbstract3DAxis"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2530,6 +2544,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 112
+        resolvedFile: "qabstract3dinputhandler.h"
+        lineNumberInResolvedFile: 19
         name: "QAbstract3DInputHandler"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2595,6 +2611,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 113
+        resolvedFile: "qabstract3dseries.h"
+        lineNumberInResolvedFile: 18
         name: "QAbstract3DSeries"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2880,6 +2898,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 114
+        resolvedFile: "qabstractdataproxy.h"
+        lineNumberInResolvedFile: 15
         name: "QAbstractDataProxy"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2912,6 +2932,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 115
+        resolvedFile: "qabstractitemmodel.h"
+        lineNumberInResolvedFile: 259
         name: "QAbstractItemModel"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -3471,6 +3493,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 106
+        resolvedFile: "qbar3dseries.h"
+        lineNumberInResolvedFile: 15
         name: "QBar3DSeries"
         accessSemantics: "reference"
         prototype: "QAbstract3DSeries"
@@ -3546,6 +3570,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 116
+        resolvedFile: "qbardataproxy.h"
+        lineNumberInResolvedFile: 22
         name: "QBarDataProxy"
         accessSemantics: "reference"
         prototype: "QAbstractDataProxy"
@@ -3639,6 +3665,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 89
+        resolvedFile: "qcategory3daxis.h"
+        lineNumberInResolvedFile: 13
         name: "QCategory3DAxis"
         accessSemantics: "reference"
         prototype: "QAbstract3DAxis"
@@ -3662,6 +3690,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 96
+        resolvedFile: "qcustom3ditem.h"
+        lineNumberInResolvedFile: 17
         name: "QCustom3DItem"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -3809,6 +3839,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 97
+        resolvedFile: "qcustom3dlabel.h"
+        lineNumberInResolvedFile: 18
         name: "QCustom3DLabel"
         accessSemantics: "reference"
         prototype: "QCustom3DItem"
@@ -3920,6 +3952,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 102
+        resolvedFile: "qcustom3dvolume.h"
+        lineNumberInResolvedFile: 18
         name: "QCustom3DVolume"
         accessSemantics: "reference"
         prototype: "QCustom3DItem"
@@ -4173,6 +4207,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 90
+        resolvedFile: "qheightmapsurfacedataproxy.h"
+        lineNumberInResolvedFile: 15
         name: "QHeightMapSurfaceDataProxy"
         accessSemantics: "reference"
         prototype: "QSurfaceDataProxy"
@@ -4318,6 +4354,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 91
+        resolvedFile: "qitemmodelbardataproxy.h"
+        lineNumberInResolvedFile: 15
         name: "QItemModelBarDataProxy"
         accessSemantics: "reference"
         prototype: "QBarDataProxy"
@@ -4625,6 +4663,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 92
+        resolvedFile: "qitemmodelscatterdataproxy.h"
+        lineNumberInResolvedFile: 16
         name: "QItemModelScatterDataProxy"
         accessSemantics: "reference"
         prototype: "QScatterDataProxy"
@@ -4837,6 +4877,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 93
+        resolvedFile: "qitemmodelsurfacedataproxy.h"
+        lineNumberInResolvedFile: 16
         name: "QItemModelSurfaceDataProxy"
         accessSemantics: "reference"
         prototype: "QSurfaceDataProxy"
@@ -5190,6 +5232,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 98
+        resolvedFile: "qlogvalue3daxisformatter.h"
+        lineNumberInResolvedFile: 13
         name: "QLogValue3DAxisFormatter"
         accessSemantics: "reference"
         prototype: "QValue3DAxisFormatter"
@@ -5244,6 +5288,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 107
+        resolvedFile: "qscatter3dseries.h"
+        lineNumberInResolvedFile: 14
         name: "QScatter3DSeries"
         accessSemantics: "reference"
         prototype: "QAbstract3DSeries"
@@ -5301,6 +5347,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 117
+        resolvedFile: "qscatterdataproxy.h"
+        lineNumberInResolvedFile: 19
         name: "QScatterDataProxy"
         accessSemantics: "reference"
         prototype: "QAbstractDataProxy"
@@ -5368,6 +5416,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 108
+        resolvedFile: "qsurface3dseries.h"
+        lineNumberInResolvedFile: 14
         name: "QSurface3DSeries"
         accessSemantics: "reference"
         prototype: "QAbstract3DSeries"
@@ -5518,6 +5568,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 118
+        resolvedFile: "qsurfacedataproxy.h"
+        lineNumberInResolvedFile: 20
         name: "QSurfaceDataProxy"
         accessSemantics: "reference"
         prototype: "QAbstractDataProxy"
@@ -5605,6 +5657,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 103
+        resolvedFile: "qtouch3dinputhandler.h"
+        lineNumberInResolvedFile: 13
         name: "QTouch3DInputHandler"
         accessSemantics: "reference"
         prototype: "Q3DInputHandler"
@@ -5617,6 +5671,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 94
+        resolvedFile: "qvalue3daxis.h"
+        lineNumberInResolvedFile: 14
         name: "QValue3DAxis"
         accessSemantics: "reference"
         prototype: "QAbstract3DAxis"
@@ -5705,6 +5761,8 @@ Module {
     Component {
         file: "private/foreigntypes_p.h"
         lineNumber: 99
+        resolvedFile: "qvalue3daxisformatter.h"
+        lineNumberInResolvedFile: 19
         name: "QValue3DAxisFormatter"
         accessSemantics: "reference"
         prototype: "QObject"

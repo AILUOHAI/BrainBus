@@ -9,6 +9,8 @@ Module {
     Component {
         file: "private/qtquickcontrols2basicforeign_p.h"
         lineNumber: 51
+        resolvedFile: "private/qquickcontextmenu_p.h"
+        lineNumberInResolvedFile: 28
         name: "QQuickContextMenu"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -38,6 +40,8 @@ Module {
     Component {
         file: "private/qtquickcontrols2basicforeign_p.h"
         lineNumber: 31
+        resolvedFile: "private/qquickoverlay_p.h"
+        lineNumberInResolvedFile: 29
         name: "QQuickOverlay"
         accessSemantics: "reference"
         defaultProperty: "data"
@@ -85,6 +89,8 @@ Module {
     Component {
         file: "private/qtquickcontrols2basicforeign_p.h"
         lineNumber: 41
+        resolvedFile: "private/qquicksplitview_p.h"
+        lineNumberInResolvedFile: 163
         name: "QQuickSplitHandleAttached"
         accessSemantics: "reference"
         prototype: "QObject"

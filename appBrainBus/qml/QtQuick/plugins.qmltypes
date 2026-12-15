@@ -9,6 +9,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 42
+        resolvedFile: "qaccessibilityhints.h"
+        lineNumberInResolvedFile: 14
         name: "QAccessibilityHints"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -281,6 +283,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 108
+        resolvedFile: "qeventpoint.h"
+        lineNumberInResolvedFile: 19
         name: "QEventPoint"
         accessSemantics: "value"
         exports: ["QtQuick/eventPoint 6.5"]
@@ -530,6 +534,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 124
+        resolvedFile: "private/qquickforeignutils_p.h"
+        lineNumberInResolvedFile: 119
         name: "QEventPointDerived"
         accessSemantics: "none"
         prototype: "QEventPoint"
@@ -540,6 +546,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 132
+        resolvedFile: "qfontvariableaxis.h"
+        lineNumberInResolvedFile: 17
         name: "QFontVariableAxis"
         accessSemantics: "value"
         Property {
@@ -797,6 +805,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 58
+        resolvedFile: "qimage.h"
+        lineNumberInResolvedFile: 36
         name: "QImage"
         accessSemantics: "value"
         prototype: "QPaintDevice"
@@ -848,6 +858,8 @@ Module {
     Component {
         file: "private/qquickitemsmodule_p.h"
         lineNumber: 32
+        resolvedFile: "qinputdevice.h"
+        lineNumberInResolvedFile: 16
         name: "QInputDevice"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -966,6 +978,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 87
+        resolvedFile: "qinputmethod.h"
+        lineNumberInResolvedFile: 18
         name: "QInputMethod"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -1115,6 +1129,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 99
+        resolvedFile: "qkeysequence.h"
+        lineNumberInResolvedFile: 34
         name: "QKeySequence"
         accessSemantics: "none"
         exports: ["QtQuick/StandardKey 2.2", "QtQuick/StandardKey 6.0"]
@@ -1211,6 +1227,8 @@ Module {
     Component {
         file: "private/qquickitemsmodule_p.h"
         lineNumber: 41
+        resolvedFile: "qpointingdevice.h"
+        lineNumberInResolvedFile: 50
         name: "QPointingDevice"
         accessSemantics: "reference"
         prototype: "QInputDevice"
@@ -1299,6 +1317,8 @@ Module {
     Component {
         file: "private/qquickitemsmodule_p.h"
         lineNumber: 50
+        resolvedFile: "qpointingdevice.h"
+        lineNumberInResolvedFile: 20
         name: "QPointingDeviceUniqueId"
         accessSemantics: "value"
         exports: [
@@ -1404,7 +1424,7 @@ Module {
     }
     Component {
         file: "private/qquickaccessibleattached_p.h"
-        lineNumber: 52
+        lineNumber: 53
         name: "QQuickAccessibleAttached"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -1426,7 +1446,7 @@ Module {
             write: "setRole"
             notify: "roleChanged"
             index: 0
-            lineNumber: 55
+            lineNumber: 56
             isFinal: true
         }
         Property {
@@ -1436,7 +1456,7 @@ Module {
             write: "setName"
             notify: "nameChanged"
             index: 1
-            lineNumber: 56
+            lineNumber: 57
             isFinal: true
         }
         Property {
@@ -1446,7 +1466,7 @@ Module {
             write: "setDescription"
             notify: "descriptionChanged"
             index: 2
-            lineNumber: 57
+            lineNumber: 58
             isFinal: true
         }
         Property {
@@ -1456,7 +1476,7 @@ Module {
             write: "setId"
             notify: "idChanged"
             index: 3
-            lineNumber: 58
+            lineNumber: 59
             isFinal: true
         }
         Property {
@@ -1466,7 +1486,7 @@ Module {
             write: "setIgnored"
             notify: "ignoredChanged"
             index: 4
-            lineNumber: 59
+            lineNumber: 60
             isFinal: true
         }
         Property {
@@ -1477,7 +1497,7 @@ Module {
             write: "setLabelledBy"
             notify: "labelledByChanged"
             index: 5
-            lineNumber: 60
+            lineNumber: 61
             isFinal: true
         }
         Property {
@@ -1488,7 +1508,7 @@ Module {
             write: "setLabelFor"
             notify: "labelForChanged"
             index: 6
-            lineNumber: 61
+            lineNumber: 62
             isFinal: true
         }
         Property {
@@ -1498,7 +1518,7 @@ Module {
             write: "set_checkable"
             notify: "checkableChanged"
             index: 7
-            lineNumber: 70
+            lineNumber: 71
             isFinal: true
         }
         Property {
@@ -1508,7 +1528,7 @@ Module {
             write: "set_checked"
             notify: "checkedChanged"
             index: 8
-            lineNumber: 71
+            lineNumber: 72
             isFinal: true
         }
         Property {
@@ -1518,7 +1538,7 @@ Module {
             write: "set_editable"
             notify: "editableChanged"
             index: 9
-            lineNumber: 72
+            lineNumber: 73
             isFinal: true
         }
         Property {
@@ -1528,7 +1548,7 @@ Module {
             write: "set_focusable"
             notify: "focusableChanged"
             index: 10
-            lineNumber: 73
+            lineNumber: 74
             isFinal: true
         }
         Property {
@@ -1538,7 +1558,7 @@ Module {
             write: "set_focused"
             notify: "focusedChanged"
             index: 11
-            lineNumber: 74
+            lineNumber: 75
             isFinal: true
         }
         Property {
@@ -1548,7 +1568,7 @@ Module {
             write: "set_multiLine"
             notify: "multiLineChanged"
             index: 12
-            lineNumber: 75
+            lineNumber: 76
             isFinal: true
         }
         Property {
@@ -1558,7 +1578,7 @@ Module {
             write: "set_readOnly"
             notify: "readOnlyChanged"
             index: 13
-            lineNumber: 76
+            lineNumber: 77
             isFinal: true
         }
         Property {
@@ -1568,7 +1588,7 @@ Module {
             write: "set_selected"
             notify: "selectedChanged"
             index: 14
-            lineNumber: 77
+            lineNumber: 78
             isFinal: true
         }
         Property {
@@ -1578,7 +1598,7 @@ Module {
             write: "set_selectable"
             notify: "selectableChanged"
             index: 15
-            lineNumber: 78
+            lineNumber: 79
             isFinal: true
         }
         Property {
@@ -1588,7 +1608,7 @@ Module {
             write: "set_pressed"
             notify: "pressedChanged"
             index: 16
-            lineNumber: 79
+            lineNumber: 80
             isFinal: true
         }
         Property {
@@ -1598,7 +1618,7 @@ Module {
             write: "set_checkStateMixed"
             notify: "checkStateMixedChanged"
             index: 17
-            lineNumber: 80
+            lineNumber: 81
             isFinal: true
         }
         Property {
@@ -1608,7 +1628,7 @@ Module {
             write: "set_defaultButton"
             notify: "defaultButtonChanged"
             index: 18
-            lineNumber: 81
+            lineNumber: 82
             isFinal: true
         }
         Property {
@@ -1618,7 +1638,7 @@ Module {
             write: "set_passwordEdit"
             notify: "passwordEditChanged"
             index: 19
-            lineNumber: 82
+            lineNumber: 83
             isFinal: true
         }
         Property {
@@ -1628,7 +1648,7 @@ Module {
             write: "set_selectableText"
             notify: "selectableTextChanged"
             index: 20
-            lineNumber: 83
+            lineNumber: 84
             isFinal: true
         }
         Property {
@@ -1638,119 +1658,119 @@ Module {
             write: "set_searchEdit"
             notify: "searchEditChanged"
             index: 21
-            lineNumber: 84
+            lineNumber: 85
             isFinal: true
         }
         Signal {
             name: "checkableChanged"
-            lineNumber: 70
-            Parameter { name: "arg"; type: "bool" }
-        }
-        Signal {
-            name: "checkedChanged"
             lineNumber: 71
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "editableChanged"
+            name: "checkedChanged"
             lineNumber: 72
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "focusableChanged"
+            name: "editableChanged"
             lineNumber: 73
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "focusedChanged"
+            name: "focusableChanged"
             lineNumber: 74
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "multiLineChanged"
+            name: "focusedChanged"
             lineNumber: 75
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "readOnlyChanged"
+            name: "multiLineChanged"
             lineNumber: 76
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "selectedChanged"
+            name: "readOnlyChanged"
             lineNumber: 77
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "selectableChanged"
+            name: "selectedChanged"
             lineNumber: 78
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "pressedChanged"
+            name: "selectableChanged"
             lineNumber: 79
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "checkStateMixedChanged"
+            name: "pressedChanged"
             lineNumber: 80
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "defaultButtonChanged"
+            name: "checkStateMixedChanged"
             lineNumber: 81
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "passwordEditChanged"
+            name: "defaultButtonChanged"
             lineNumber: 82
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "selectableTextChanged"
+            name: "passwordEditChanged"
             lineNumber: 83
             Parameter { name: "arg"; type: "bool" }
         }
         Signal {
-            name: "searchEditChanged"
+            name: "selectableTextChanged"
             lineNumber: 84
             Parameter { name: "arg"; type: "bool" }
         }
-        Signal { name: "roleChanged"; lineNumber: 248 }
-        Signal { name: "nameChanged"; lineNumber: 249 }
-        Signal { name: "descriptionChanged"; lineNumber: 250 }
-        Signal { name: "idChanged"; lineNumber: 251 }
-        Signal { name: "ignoredChanged"; lineNumber: 252 }
-        Signal { name: "labelledByChanged"; lineNumber: 253 }
-        Signal { name: "labelForChanged"; lineNumber: 254 }
-        Signal { name: "pressAction"; lineNumber: 255 }
-        Signal { name: "toggleAction"; lineNumber: 256 }
-        Signal { name: "increaseAction"; lineNumber: 257 }
-        Signal { name: "decreaseAction"; lineNumber: 258 }
-        Signal { name: "scrollUpAction"; lineNumber: 259 }
-        Signal { name: "scrollDownAction"; lineNumber: 260 }
-        Signal { name: "scrollLeftAction"; lineNumber: 261 }
-        Signal { name: "scrollRightAction"; lineNumber: 262 }
-        Signal { name: "previousPageAction"; lineNumber: 263 }
-        Signal { name: "nextPageAction"; lineNumber: 264 }
-        Method { name: "valueChanged"; lineNumber: 236 }
-        Method { name: "cursorPositionChanged"; lineNumber: 240 }
+        Signal {
+            name: "searchEditChanged"
+            lineNumber: 85
+            Parameter { name: "arg"; type: "bool" }
+        }
+        Signal { name: "roleChanged"; lineNumber: 259 }
+        Signal { name: "nameChanged"; lineNumber: 260 }
+        Signal { name: "descriptionChanged"; lineNumber: 261 }
+        Signal { name: "idChanged"; lineNumber: 262 }
+        Signal { name: "ignoredChanged"; lineNumber: 263 }
+        Signal { name: "labelledByChanged"; lineNumber: 264 }
+        Signal { name: "labelForChanged"; lineNumber: 265 }
+        Signal { name: "pressAction"; lineNumber: 266 }
+        Signal { name: "toggleAction"; lineNumber: 267 }
+        Signal { name: "increaseAction"; lineNumber: 268 }
+        Signal { name: "decreaseAction"; lineNumber: 269 }
+        Signal { name: "scrollUpAction"; lineNumber: 270 }
+        Signal { name: "scrollDownAction"; lineNumber: 271 }
+        Signal { name: "scrollLeftAction"; lineNumber: 272 }
+        Signal { name: "scrollRightAction"; lineNumber: 273 }
+        Signal { name: "previousPageAction"; lineNumber: 274 }
+        Signal { name: "nextPageAction"; lineNumber: 275 }
+        Method { name: "valueChanged"; lineNumber: 247 }
+        Method { name: "cursorPositionChanged"; lineNumber: 251 }
         Method {
             name: "setIgnored"
-            lineNumber: 245
+            lineNumber: 256
             Parameter { name: "ignored"; type: "bool" }
         }
         Method {
             name: "stripHtml"
             revision: 1538
             type: "QString"
-            lineNumber: 230
+            lineNumber: 241
             Parameter { name: "html"; type: "QString" }
         }
         Method {
             name: "announce"
             revision: 1544
-            lineNumber: 233
+            lineNumber: 244
             Parameter { name: "message"; type: "QString" }
             Parameter { name: "politeness"; type: "QAccessible::AnnouncementPoliteness" }
         }
@@ -1758,7 +1778,7 @@ Module {
             name: "announce"
             revision: 1544
             isCloned: true
-            lineNumber: 233
+            lineNumber: 244
             Parameter { name: "message"; type: "QString" }
         }
     }
@@ -3758,6 +3778,8 @@ Module {
     Component {
         file: "private/qquickvaluetypes_p.h"
         lineNumber: 550
+        resolvedFile: "qcolorspace.h"
+        lineNumberInResolvedFile: 20
         name: "QColorSpace"
         accessSemantics: "value"
         extension: "QQuickColorSpaceValueType"
@@ -6095,6 +6117,8 @@ Module {
     Component {
         file: "private/qquickvaluetypes_p.h"
         lineNumber: 416
+        resolvedFile: "qfont.h"
+        lineNumberInResolvedFile: 21
         name: "QFont"
         accessSemantics: "value"
         extension: "QQuickFontValueType"
@@ -21162,6 +21186,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 75
+        resolvedFile: "qvalidator.h"
+        lineNumberInResolvedFile: 141
         name: "QRegularExpressionValidator"
         accessSemantics: "reference"
         prototype: "QValidator"
@@ -21193,6 +21219,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 140
+        resolvedFile: "qscreen.h"
+        lineNumberInResolvedFile: 31
         name: "QScreen"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -21469,6 +21497,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 50
+        resolvedFile: "qstylehints.h"
+        lineNumberInResolvedFile: 16
         name: "QStyleHints"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -21850,6 +21880,8 @@ Module {
     Component {
         file: "private/qquickforeignutils_p.h"
         lineNumber: 66
+        resolvedFile: "qvalidator.h"
+        lineNumberInResolvedFile: 24
         name: "QValidator"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -21863,6 +21895,8 @@ Module {
     Component {
         file: "private/qquickwindowmodule_p.h"
         lineNumber: 29
+        resolvedFile: "qwindow.h"
+        lineNumberInResolvedFile: 62
         name: "QWindow"
         accessSemantics: "reference"
         prototype: "QObject"

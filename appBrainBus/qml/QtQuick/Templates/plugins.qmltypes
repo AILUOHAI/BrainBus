@@ -9,6 +9,8 @@ Module {
     Component {
         file: "private/qquickdialog_p.h"
         lineNumber: 123
+        resolvedFile: "qpa/qplatformdialoghelper.h"
+        lineNumberInResolvedFile: 149
         name: "QColorDialogOptions"
         accessSemantics: "none"
         Enum {
@@ -27,6 +29,8 @@ Module {
     Component {
         file: "private/qquickdialog_p.h"
         lineNumber: 130
+        resolvedFile: "qpa/qplatformdialoghelper.h"
+        lineNumberInResolvedFile: 263
         name: "QFileDialogOptions"
         accessSemantics: "none"
         Enum {
@@ -81,6 +85,8 @@ Module {
     Component {
         file: "private/qquickdialog_p.h"
         lineNumber: 137
+        resolvedFile: "qpa/qplatformdialoghelper.h"
+        lineNumberInResolvedFile: 209
         name: "QFontDialogOptions"
         accessSemantics: "none"
         Enum {
@@ -428,6 +434,7 @@ Module {
         Method { name: "click"; revision: 1544; lineNumber: 123 }
         Method { name: "animateClick"; revision: 1544; lineNumber: 124 }
         Method { name: "accessiblePressAction"; lineNumber: 184 }
+        Method { name: "accessibleToggleAction"; lineNumber: 185 }
     }
     Component {
         file: "private/qquickaction_p.h"
@@ -3182,20 +3189,22 @@ Module {
             isReadonly: true
             isFinal: true
         }
-        Signal { name: "fromChanged"; lineNumber: 82 }
-        Signal { name: "toChanged"; lineNumber: 83 }
-        Signal { name: "valueChanged"; lineNumber: 84 }
-        Signal { name: "stepSizeChanged"; lineNumber: 85 }
-        Signal { name: "decimalsChanged"; lineNumber: 86 }
-        Signal { name: "editableChanged"; lineNumber: 87 }
-        Signal { name: "validatorChanged"; lineNumber: 89 }
-        Signal { name: "textFromValueChanged"; lineNumber: 91 }
-        Signal { name: "valueFromTextChanged"; lineNumber: 92 }
-        Signal { name: "valueModified"; lineNumber: 93 }
-        Signal { name: "inputMethodHintsChanged"; lineNumber: 94 }
-        Signal { name: "inputMethodComposingChanged"; lineNumber: 95 }
-        Signal { name: "wrapChanged"; lineNumber: 96 }
-        Signal { name: "displayTextChanged"; lineNumber: 97 }
+        Signal { name: "fromChanged"; lineNumber: 86 }
+        Signal { name: "toChanged"; lineNumber: 87 }
+        Signal { name: "valueChanged"; lineNumber: 88 }
+        Signal { name: "stepSizeChanged"; lineNumber: 89 }
+        Signal { name: "decimalsChanged"; lineNumber: 90 }
+        Signal { name: "editableChanged"; lineNumber: 91 }
+        Signal { name: "validatorChanged"; lineNumber: 93 }
+        Signal { name: "textFromValueChanged"; lineNumber: 95 }
+        Signal { name: "valueFromTextChanged"; lineNumber: 96 }
+        Signal { name: "valueModified"; lineNumber: 97 }
+        Signal { name: "inputMethodHintsChanged"; lineNumber: 98 }
+        Signal { name: "inputMethodComposingChanged"; lineNumber: 99 }
+        Signal { name: "wrapChanged"; lineNumber: 100 }
+        Signal { name: "displayTextChanged"; lineNumber: 101 }
+        Method { name: "increase"; lineNumber: 82 }
+        Method { name: "decrease"; lineNumber: 83 }
     }
     Component {
         file: "private/qquickdrawer_p.h"
@@ -7342,20 +7351,22 @@ Module {
             isReadonly: true
             isFinal: true
         }
-        Signal { name: "fromChanged"; lineNumber: 79 }
-        Signal { name: "toChanged"; lineNumber: 80 }
-        Signal { name: "valueChanged"; lineNumber: 81 }
-        Signal { name: "stepSizeChanged"; lineNumber: 82 }
-        Signal { name: "editableChanged"; lineNumber: 83 }
-        Signal { name: "liveChanged"; revision: 1542; lineNumber: 84 }
-        Signal { name: "validatorChanged"; lineNumber: 86 }
-        Signal { name: "textFromValueChanged"; lineNumber: 88 }
-        Signal { name: "valueFromTextChanged"; lineNumber: 89 }
-        Signal { name: "valueModified"; revision: 514; lineNumber: 91 }
-        Signal { name: "inputMethodHintsChanged"; revision: 514; lineNumber: 92 }
-        Signal { name: "inputMethodComposingChanged"; revision: 514; lineNumber: 93 }
-        Signal { name: "wrapChanged"; revision: 515; lineNumber: 95 }
-        Signal { name: "displayTextChanged"; revision: 516; lineNumber: 97 }
+        Signal { name: "fromChanged"; lineNumber: 83 }
+        Signal { name: "toChanged"; lineNumber: 84 }
+        Signal { name: "valueChanged"; lineNumber: 85 }
+        Signal { name: "stepSizeChanged"; lineNumber: 86 }
+        Signal { name: "editableChanged"; lineNumber: 87 }
+        Signal { name: "liveChanged"; revision: 1542; lineNumber: 88 }
+        Signal { name: "validatorChanged"; lineNumber: 90 }
+        Signal { name: "textFromValueChanged"; lineNumber: 92 }
+        Signal { name: "valueFromTextChanged"; lineNumber: 93 }
+        Signal { name: "valueModified"; revision: 514; lineNumber: 95 }
+        Signal { name: "inputMethodHintsChanged"; revision: 514; lineNumber: 96 }
+        Signal { name: "inputMethodComposingChanged"; revision: 514; lineNumber: 97 }
+        Signal { name: "wrapChanged"; revision: 515; lineNumber: 99 }
+        Signal { name: "displayTextChanged"; revision: 516; lineNumber: 101 }
+        Method { name: "increase"; lineNumber: 79 }
+        Method { name: "decrease"; lineNumber: 80 }
     }
     Component {
         file: "private/qquicksplitview_p.h"

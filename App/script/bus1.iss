@@ -3,7 +3,7 @@
 ; Non-commercial use only
 
 #define MyAppName "BrainBus"
-#define MyAppVersion "1.0"
+#define MyAppVersion "1.8"
 #define MyAppPublisher "Shenzhen Ailuohai Power Technology Co., Ltd."
 #define MyAppURL "www.ailuohai-tech.com"
 #define MyAppExeName "appBrainBus.exe"
@@ -38,9 +38,9 @@ ChangesAssociations=yes
 DisableProgramGroupPage=yes
 ; Uncomment the following line to run in non administrative install mode (install for current user only).
 ;PrivilegesRequired=lowest
-OutputDir=F:\ProRUSefi\QT-Dash\GitBrainBus\BrainBus\App
+OutputDir=E:\Pro_RUSefi\QT-Dash\GitBrainBus\BrainBus\App
 OutputBaseFilename=BrainBus
-SetupIconFile=F:\ProRUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\BrainBus.png
+SetupIconFile=E:\Pro_RUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\BrainBus.ico
 SolidCompression=yes
 WizardStyle=modern dynamic
 
@@ -52,8 +52,9 @@ Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "F:\ProRUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "F:\ProRUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "E:\Pro_RUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "E:\Pro_RUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "E:\Pro_RUSefi\QT-Dash\GitBrainBus\BrainBus\appBrainBus\BrainBus.ico"; DestDir: "{app}"; Flags: ignoreversion
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files
 
 [Registry]
@@ -63,8 +64,8 @@ Root: HKA; Subkey: "Software\Classes\{#MyAppAssocKey}\DefaultIcon"; ValueType: s
 Root: HKA; Subkey: "Software\Classes\{#MyAppAssocKey}\shell\open\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#MyAppExeName}"" ""%1"""
 
 [Icons]
-Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
-Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
+Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\BrainBus.ico"
+Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon; IconFilename: "{app}\BrainBus.ico"
 
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "{cm:LaunchProgram,{#StringChange(MyAppName, '&', '&&')}}"; Flags: nowait postinstall skipifsilent

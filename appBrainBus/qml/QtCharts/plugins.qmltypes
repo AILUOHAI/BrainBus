@@ -9,6 +9,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 275
+        resolvedFile: "qabstractaxis.h"
+        lineNumberInResolvedFile: 17
         name: "QAbstractAxis"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -426,6 +428,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 109
+        resolvedFile: "qabstractbarseries.h"
+        lineNumberInResolvedFile: 16
         name: "QAbstractBarSeries"
         accessSemantics: "reference"
         prototype: "QAbstractSeries"
@@ -574,6 +578,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 304
+        resolvedFile: "qabstractseries.h"
+        lineNumberInResolvedFile: 17
         name: "QAbstractSeries"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -654,6 +660,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 99
+        resolvedFile: "qbarcategoryaxis.h"
+        lineNumberInResolvedFile: 13
         name: "QBarCategoryAxis"
         accessSemantics: "reference"
         prototype: "QAbstractAxis"
@@ -725,6 +733,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 71
+        resolvedFile: "qbarmodelmapper.h"
+        lineNumberInResolvedFile: 22
         name: "QBarModelMapper"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -738,6 +748,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 167
+        resolvedFile: "qboxplotmodelmapper.h"
+        lineNumberInResolvedFile: 21
         name: "QBoxPlotModelMapper"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -764,6 +776,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 202
+        resolvedFile: "qcandlestickmodelmapper.h"
+        lineNumberInResolvedFile: 22
         name: "QCandlestickModelMapper"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -799,6 +813,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 237
+        resolvedFile: "qdatetimeaxis.h"
+        lineNumberInResolvedFile: 17
         name: "QDateTimeAxis"
         accessSemantics: "reference"
         prototype: "QAbstractAxis"
@@ -874,6 +890,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 81
+        resolvedFile: "qhbarmodelmapper.h"
+        lineNumberInResolvedFile: 14
         name: "QHBarModelMapper"
         accessSemantics: "reference"
         prototype: "QBarModelMapper"
@@ -948,6 +966,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 176
+        resolvedFile: "qhboxplotmodelmapper.h"
+        lineNumberInResolvedFile: 15
         name: "QHBoxPlotModelMapper"
         accessSemantics: "reference"
         prototype: "QBoxPlotModelMapper"
@@ -1022,6 +1042,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 211
+        resolvedFile: "qhcandlestickmodelmapper.h"
+        lineNumberInResolvedFile: 11
         name: "QHCandlestickModelMapper"
         accessSemantics: "reference"
         prototype: "QCandlestickModelMapper"
@@ -1104,6 +1126,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 139
+        resolvedFile: "qhpiemodelmapper.h"
+        lineNumberInResolvedFile: 14
         name: "QHPieModelMapper"
         accessSemantics: "reference"
         prototype: "QPieModelMapper"
@@ -1178,6 +1202,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 257
+        resolvedFile: "qhxymodelmapper.h"
+        lineNumberInResolvedFile: 14
         name: "QHXYModelMapper"
         accessSemantics: "reference"
         prototype: "QXYModelMapper"
@@ -1265,6 +1291,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 332
+        resolvedFile: "qlegend.h"
+        lineNumberInResolvedFile: 19
         name: "QLegend"
         accessSemantics: "reference"
         prototype: "QGraphicsWidget"
@@ -1452,6 +1480,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 295
+        resolvedFile: "qlogvalueaxis.h"
+        lineNumberInResolvedFile: 17
         name: "QLogValueAxis"
         accessSemantics: "reference"
         prototype: "QAbstractAxis"
@@ -1568,6 +1598,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 129
+        resolvedFile: "qpiemodelmapper.h"
+        lineNumberInResolvedFile: 21
         name: "QPieModelMapper"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -1581,6 +1613,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 90
+        resolvedFile: "qvbarmodelmapper.h"
+        lineNumberInResolvedFile: 12
         name: "QVBarModelMapper"
         accessSemantics: "reference"
         prototype: "QBarModelMapper"
@@ -1655,6 +1689,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 184
+        resolvedFile: "qvboxplotmodelmapper.h"
+        lineNumberInResolvedFile: 14
         name: "QVBoxPlotModelMapper"
         accessSemantics: "reference"
         prototype: "QBoxPlotModelMapper"
@@ -1729,6 +1765,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 219
+        resolvedFile: "qvcandlestickmodelmapper.h"
+        lineNumberInResolvedFile: 11
         name: "QVCandlestickModelMapper"
         accessSemantics: "reference"
         prototype: "QCandlestickModelMapper"
@@ -1811,6 +1849,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 148
+        resolvedFile: "qvpiemodelmapper.h"
+        lineNumberInResolvedFile: 14
         name: "QVPieModelMapper"
         accessSemantics: "reference"
         prototype: "QPieModelMapper"
@@ -1885,6 +1925,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 266
+        resolvedFile: "qvxymodelmapper.h"
+        lineNumberInResolvedFile: 14
         name: "QVXYModelMapper"
         accessSemantics: "reference"
         prototype: "QXYModelMapper"
@@ -1959,6 +2001,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 285
+        resolvedFile: "qvalueaxis.h"
+        lineNumberInResolvedFile: 13
         name: "QValueAxis"
         accessSemantics: "reference"
         prototype: "QAbstractAxis"
@@ -2107,6 +2151,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 247
+        resolvedFile: "qxymodelmapper.h"
+        lineNumberInResolvedFile: 21
         name: "QXYModelMapper"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -2117,6 +2163,8 @@ Module {
     Component {
         file: "private/declarativeforeigntypes_p.h"
         lineNumber: 314
+        resolvedFile: "qxyseries.h"
+        lineNumberInResolvedFile: 22
         name: "QXYSeries"
         accessSemantics: "reference"
         prototype: "QAbstractSeries"

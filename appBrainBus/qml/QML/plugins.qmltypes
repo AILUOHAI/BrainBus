@@ -149,6 +149,8 @@ Module {
     Component {
         file: "private/qqmlbuiltins_p.h"
         lineNumber: 517
+        resolvedFile: "qqmlcomponent.h"
+        lineNumberInResolvedFile: 32
         name: "QQmlComponent"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -351,6 +353,8 @@ Module {
     Component {
         file: "private/qqmlvaluetype_p.h"
         lineNumber: 364
+        resolvedFile: "qeasingcurve.h"
+        lineNumberInResolvedFile: 20
         name: "QEasingCurve"
         accessSemantics: "value"
         extension: "QQmlEasingValueType"
@@ -526,6 +530,8 @@ Module {
     Component {
         file: "private/qqmllocale_p.h"
         lineNumber: 94
+        resolvedFile: "qlocale.h"
+        lineNumberInResolvedFile: 29
         name: "QLocale"
         accessSemantics: "value"
         extension: "QQmlLocaleValueType"
@@ -2262,6 +2268,8 @@ Module {
     Component {
         file: "private/qqmlbuiltins_p.h"
         lineNumber: 109
+        resolvedFile: "qobject.h"
+        lineNumberInResolvedFile: 105
         name: "QObject"
         accessSemantics: "reference"
         extension: "Object"
@@ -2511,6 +2519,8 @@ Module {
     Component {
         file: "private/qqmlbuiltins_p.h"
         lineNumber: 525
+        resolvedFile: "qqmlscriptstring.h"
+        lineNumberInResolvedFile: 24
         name: "QQmlScriptString"
         accessSemantics: "value"
     }

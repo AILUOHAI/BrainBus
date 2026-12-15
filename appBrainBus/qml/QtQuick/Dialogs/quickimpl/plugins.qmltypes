@@ -9,6 +9,8 @@ Module {
     Component {
         file: "private/qtquickdialogs2quickimplforeign_p.h"
         lineNumber: 48
+        resolvedFile: "private/qquickabstractbutton_p.h"
+        lineNumberInResolvedFile: 27
         name: "QQuickAbstractButton"
         accessSemantics: "reference"
         prototype: "QQuickControl"
@@ -233,6 +235,7 @@ Module {
         Method { name: "click"; revision: 1544; lineNumber: 123 }
         Method { name: "animateClick"; revision: 1544; lineNumber: 124 }
         Method { name: "accessiblePressAction"; lineNumber: 184 }
+        Method { name: "accessibleToggleAction"; lineNumber: 185 }
     }
     Component {
         file: "private/qquickabstractcolorpicker_p.h"
@@ -707,6 +710,8 @@ Module {
     Component {
         file: "private/qtquickdialogs2quickimplforeign_p.h"
         lineNumber: 40
+        resolvedFile: "private/qquickcontrol_p.h"
+        lineNumberInResolvedFile: 32
         name: "QQuickControl"
         accessSemantics: "reference"
         defaultProperty: "data"
@@ -1073,6 +1078,8 @@ Module {
     Component {
         file: "private/qtquickdialogs2quickimplforeign_p.h"
         lineNumber: 73
+        resolvedFile: "private/qquickdialog_p.h"
+        lineNumberInResolvedFile: 29
         name: "QQuickDialog"
         accessSemantics: "reference"
         defaultProperty: "contentData"
@@ -1466,6 +1473,8 @@ Module {
     Component {
         file: "private/qtquickdialogs2quickimplforeign_p.h"
         lineNumber: 29
+        resolvedFile: "private/qquickfilenamefilter_p.h"
+        lineNumberInResolvedFile: 28
         name: "QQuickFileNameFilter"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -1842,6 +1851,8 @@ Module {
     Component {
         file: "private/qtquickdialogs2quickimplforeign_p.h"
         lineNumber: 56
+        resolvedFile: "private/qquickicon_p.h"
+        lineNumberInResolvedFile: 31
         name: "QQuickIcon"
         accessSemantics: "value"
         Property {
@@ -1995,6 +2006,8 @@ Module {
     Component {
         file: "private/qtquickdialogs2quickimplforeign_p.h"
         lineNumber: 65
+        resolvedFile: "private/qquickpopup_p.h"
+        lineNumberInResolvedFile: 43
         name: "QQuickPopup"
         accessSemantics: "reference"
         defaultProperty: "contentData"
