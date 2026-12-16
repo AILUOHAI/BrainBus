@@ -1,0 +1,4 @@
+module BrainBus.Widgets
+Gauge 1.0 Gauge.qml
+GaugeArc 1.0 GaugeArc.qml
+LiveChart 1.0 LiveChart.qml

@@ -3,7 +3,7 @@
 ; Non-commercial use only
 
 #define MyAppName "BrainBus"
-#define MyAppVersion "1.8"
+#define MyAppVersion "1.9"
 #define MyAppPublisher "Shenzhen Ailuohai Power Technology Co., Ltd."
 #define MyAppURL "www.ailuohai-tech.com"
 #define MyAppExeName "appBrainBus.exe"

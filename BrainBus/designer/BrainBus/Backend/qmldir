@@ -1,0 +1,15 @@
+module BrainBus.Backend
+singleton DeviceLink 1.0 DeviceLink.qml
+singleton LiveData 1.0 LiveData.qml
+singleton Calibration 1.0 Calibration.qml
+singleton DeviceConfig 1.0 DeviceConfig.qml
+singleton IoConfig 1.0 IoConfig.qml
+singleton Motohours 1.0 Motohours.qml
+singleton TouchCal 1.0 TouchCal.qml
+singleton Gps 1.0 Gps.qml
+singleton FirmwareManager 1.0 FirmwareManager.qml
+singleton LanguageManager 1.0 LanguageManager.qml
+singleton DashConfig 1.0 DashConfig.qml
+CalibrationTable 1.0 CalibrationTable.qml
+singleton Fuel 1.0 Fuel.qml
+singleton ErrLog 1.0 ErrLog.qml
